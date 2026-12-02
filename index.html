@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Utilidades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Central de Utilidades</h1>
+        <p>Ferramentas simples e práticas para resolver situações do dia a dia.</p>
+    </header>
+
+    <main>
+        <section class="ferramentas">
+            <article class="card">
+                <h2>Calculadora de Descontos</h2>
+                <p>Descubra quanto você economiza em uma compra.</p>
+
+                <label for="preco-original">Preço original (R$):</label>
+                <input type="number" id="preco-original" placeholder="Ex.: 200">
+
+                <label for="percentual-desconto">Desconto (%):</label>
+                <input type="number" id="percentual-desconto" placeholder="Ex.: 15">
+
+                <button type="button" onclick="calcularDescontoNaPagina()">Calcular Desconto</button>
+                <p id="resultado-desconto"></p>
+            </article>
+
+            <article class="card">
+                <h2>Calculadora de Parcelas</h2>
+                <p>Calcule o valor das parcelas de uma compra.</p>
+
+                <label for="valor-compra">Valor total da compra (R$):</label>
+                <input type="number" id="valor-compra" placeholder="Ex.: 1200">
+
+                <label for="quantidade-parcelas">Quantidade de parcelas:</label>
+                <input type="number" id="quantidade-parcelas" placeholder="Ex.: 6">
+
+                <button type="button" onclick="calcularParcelasNaPagina()">Calcular Parcelas</button>
+                <p id="resultado-parcelas"></p>
+            </article>
+
+            <article class="card">
+                <h2>Simulador de Investimentos</h2>
+                <p>Simule o crescimento de um investimento ao longo do tempo.</p>
+
+                <label for="valor-inicial">Investimento inicial (R$):</label>
+                <input type="number" id="valor-inicial" placeholder="Ex.: 1000">
+
+                <label for="aporte-mensal">Aporte mensal (R$):</label>
+                <input type="number" id="aporte-mensal" placeholder="Ex.: 200">
+
+                <label for="taxa-mensal">Taxa de rendimento mensal (%):</label>
+                <input type="number" id="taxa-mensal" placeholder="Ex.: 1">
+
+                <label for="periodo-meses">Período (meses):</label>
+                <input type="number" id="periodo-meses" placeholder="Ex.: 12">
+
+                <button type="button" onclick="simularInvestimentoNaPagina()">Simular Investimento</button>
+                <p id="resultado-investimento"></p>
+            </article>
+
+            <article class="card">
+                <h2>Divisor de Despesas</h2>
+                <p>Descubra quanto cada pessoa deve pagar em uma conta compartilhada.</p>
+
+                <label for="descricao-despesa">Descrição da despesa:</label>
+                <input type="text" id="descricao-despesa" placeholder="Ex.: Almoço">
+
+                <label for="valor-despesa">Valor da despesa (R$):</label>
+                <input type="number" id="valor-despesa" placeholder="Ex.: 80">
+
+                <button type="button" onclick="adicionarDespesaNaPagina()">Adicionar Despesa</button>
+
+                <p id="lista-despesas">Nenhuma despesa adicionada.</p>
+
+                <label for="quantidade-pessoas">Quantidade de pessoas:</label>
+                <input type="number" id="quantidade-pessoas" placeholder="Ex.: 4">
+
+                <button type="button" onclick="dividirDespesasNaPagina()">Dividir Despesas</button>
+                <p id="resultado-despesas"></p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Central de Utilidades - Vívian Tomosique</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
